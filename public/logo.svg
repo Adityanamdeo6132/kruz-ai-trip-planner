@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1232 1232"
+     width="1232" height="1232">
+
+  <g fill="none"
+     stroke="#00184D"
+     stroke-width="44"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Umbrella outer canopy -->
+    <path d="
+      M124 574
+      C153 407 242 267 374 183
+      C449 135 535 112 624 112
+      C713 112 800 135 875 183
+      C1007 267 1096 407 1126 574
+    "/>
+
+    <!-- Umbrella scalloped lower edge -->
+    <path d="
+      M124 574
+      C153 513 207 480 270 480
+      C323 480 365 510 388 558
+      C414 510 456 480 507 480
+      C558 480 603 509 627 552
+      C651 509 696 480 747 480
+      C798 480 840 510 854 558
+      C877 510 920 480 974 480
+      C1038 480 1095 514 1126 574
+    "/>
+
+    <!-- Umbrella ribs -->
+    <path d="M625 126 C495 174 407 306 388 558"/>
+    <path d="M625 126 C535 210 473 333 464 480"/>
+    <path d="M625 126 L627 554"/>
+    <path d="M625 126 C714 210 775 333 788 480"/>
+    <path d="M625 126 C755 174 842 306 854 558"/>
+    <path d="M625 126 C808 156 933 291 974 480"/>
+
+    <!-- Central top button -->
+    <path d="M624 77 L624 121"/>
+
+    <!-- Vertical lower elements -->
+    <path d="M387 559 L387 1174"/>
+    <path d="M463 612 L463 1174"/>
+    <path d="M541 612 L541 1174"/>
+    <path d="M625 551 L625 1174"/>
+
+    <!-- Main diagonal -->
+    <path d="M463 962 L797 612"/>
+
+    <!-- Secondary diagonal -->
+    <path d="M542 962 L909 612"/>
+
+    <!-- Lower sweeping form -->
+    <path d="
+      M625 856
+      C683 936 744 1031 811 1093
+      C852 1131 908 1139 954 1095
+    "/>
+
+    <!-- Lower long curve -->
+    <path d="
+      M625 958
+      C694 1044 766 1148 856 1160
+      C914 1168 969 1148 1000 1111
+    "/>
+
+    <!-- Inner diagonal/handle -->
+    <path d="M668 850 L854 1074"/>
+
+  </g>
+
+  <!-- Four-point sparkle -->
+  <path fill="#00184D" d="
+    M1023 900
+    C1030 958 1049 988 1126 1004
+    C1049 1019 1030 1049 1023 1111
+    C1016 1049 997 1019 920 1004
+    C997 988 1016 958 1023 900 Z
+  "/>
+
+</svg>
